@@ -1,10 +1,10 @@
+import Navbar from '../fragments/navigation/Navbar';
+
 const MainLayout = ({ children }) => {
   return (
     <div className="flex flex-col">
-      <header>
-        <nav>logo</nav>
-      </header>
-      <main>{children}</main>
+      <Navbar />
+      <main className="mt-16 px-[5%]">{children}</main>
     </div>
   );
 };

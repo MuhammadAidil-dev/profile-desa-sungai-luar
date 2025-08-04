@@ -3,7 +3,7 @@ import MainLayout from '../../layouts/MainLayout';
 const HomeView = () => {
   return (
     <MainLayout>
-      <div className="text-2xl font-semibold text-primary">Halaman Home</div>
+      <div className="p-4 flex flex-col">Halaman Home</div>
     </MainLayout>
   );
 };
