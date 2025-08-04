@@ -23,11 +23,11 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className="bg-white fixed top-0 inset-x-0 py-2 px-[5%] shadow-md">
+    <header className="bg-white fixed top-0 inset-x-0 py-2 px-[5%] shadow-md z-50">
       <nav className="flex justify-between items-center">
         <a href="#" className="w-[50px] h-[50px] md:w-[70px] md:h-[70px]">
           <img
-            src="/public/logo kkn.jpg"
+            src="/public/logo-2.png"
             alt="Logo KKN Sungai Luar"
             className="w-full object-cover"
           />
