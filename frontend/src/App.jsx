@@ -1,10 +1,10 @@
 import { Routes, Route } from 'react-router';
-import HomePage from './pages/HomePage';
+import LandingPage from './pages';
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<HomePage />} />
+      <Route path="/" element={<LandingPage />} />
     </Routes>
   );
 }

@@ -1,12 +1,28 @@
-import MainLayout from '../../layouts/MainLayout';
+import ClipPath from '../../fragments/label/ClipPath';
 
 const HomeView = () => {
   return (
-    <MainLayout>
-      <div id="beranda" className="flex flex-col py-4">
-        <div className="inline-block w-32 bg-primary text-white font-semibold px-6 py-2 [clip-path:polygon(0_0,100%_0,85%_100%,0%_100%)]">
-          Profil
+    <>
+      <div id="beranda" className="w-full h-screen relative">
+        <img
+          src="/public/sungai_luar.jpg"
+          alt="desa sungai luar"
+          className="w-full object-cover h-screen"
+        />
+        <div className="bg-black/55 absolute inset-0 w-full h-screen flex justify-center items-center">
+          <div className="flex flex-col gap-4">
+            <h2 className="text-3xl font-bold text-white md:text-4xl">
+              Desa Sungai Luar
+            </h2>
+            <button className="text-white cursor-pointer font-semibold text-sm bg-primary w-32 py-2 px-4 rounded-sm mx-auto hover:bg-hover transition-colors">
+              Jelajahi
+            </button>
+          </div>
         </div>
+      </div>
+
+      <div id="profile" className="flex flex-col py-4 px-[5%] mt-8">
+        <ClipPath text="Profil" />
         <div className="mt-4 flex flex-col gap-4 md:flex-row lg:gap-8">
           <p className="flex-1 text-sm text-justify">
             Desa Sungai Luar merupakan salah satu desa yang terletak di
@@ -35,7 +51,7 @@ const HomeView = () => {
           </div>
         </div>
       </div>
-    </MainLayout>
+    </>
   );
 };
 
